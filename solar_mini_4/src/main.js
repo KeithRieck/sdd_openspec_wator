@@ -1,9 +1,9 @@
 // Phaser game configuration and entry point
 // R14: Phaser integration - loads Phaser 4.x from CDN
 
-import Phaser from 'phaser';
-import { BootScene } from './src/scenes/BootScene.js';
-import { SimulationScene } from './src/scenes/SimulationScene.js';
+// import Phaser from 'phaser';
+import { BootScene } from './scenes/BootScene.js';
+import { SimulationScene } from './scenes/SimulationScene.js';
 
 export class PhaserGame extends Phaser.Game {
     constructor() {

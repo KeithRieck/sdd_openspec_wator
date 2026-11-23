@@ -2,7 +2,7 @@
  * BootScene - Preload, layout setup, Phaser game initialization.
  * R14: Phaser integration
  */
-import Phaser from 'phaser';
+// import Phaser from 'phaser';
 
 export class BootScene extends Phaser.Scene {
     /**

@@ -5,7 +5,7 @@
  * R11: Population statistics
  * R12: Layout and responsive design
  */
-import Phaser from 'phaser';
+// import Phaser from 'phaser';
 import {
     GRID_WIDTH,
     GRID_HEIGHT,
