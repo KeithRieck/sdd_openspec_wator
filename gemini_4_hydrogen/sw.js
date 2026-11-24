@@ -6,7 +6,7 @@
  * Traces to: PWA-01, PWA-03
  */
 
-const CACHE_NAME = 'wator-phaser-v1';
+const CACHE_NAME = 'wator-gemini_4_hydrogen';
 const APP_SHELL = [
     './',
     './index.html',

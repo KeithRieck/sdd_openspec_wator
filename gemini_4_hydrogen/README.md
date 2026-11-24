@@ -1,4 +1,4 @@
-Hosted at:  https://keithrieck.github.io/sdd_openspec_wator/geminin_4_hydrogen/index.html
+Hosted at:  https://keithrieck.github.io/sdd_openspec_wator/gemini_4_hydrogen/index.html
 
 # Wa-Tor simulations with Geminin 4 Hydrogen
 Create a browser-based [Wa-Tor](https://en.wikipedia.org/wiki/Wa-Tor) simulation that emphasizes correct predator-prey cellular automaton behavior.
