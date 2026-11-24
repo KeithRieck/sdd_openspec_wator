@@ -25,6 +25,7 @@ Hosted at:
 * https://keithrieck.github.io/sdd_openspec_wator/mimo_v2.6/index.html
 * https://keithrieck.github.io/sdd_openspec_wator/mistral_large_4/index.html
 * https://keithrieck.github.io/sdd_openspec_wator/solar_mini_4/index.html
+* https://keithrieck.github.io/sdd_openspec_wator/geminin_4_hydrogen/index.html
 
 
 # Wa-Tor simulations
