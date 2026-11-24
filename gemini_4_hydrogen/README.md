@@ -16,3 +16,7 @@ This project used the model [Gemini 4 Hydrogen](https://artificialanalysis.ai/mo
 
 3. Apply step:
     - `/openspec-apply-change`
+
+4. Archive step:
+    - `/openspec-archive-change`
+    - Total cost for this project:  $1.17
