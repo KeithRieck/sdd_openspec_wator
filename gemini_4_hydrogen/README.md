@@ -1,6 +1,6 @@
 Hosted at:  https://keithrieck.github.io/sdd_openspec_wator/gemini_4_hydrogen/index.html
 
-# Wa-Tor simulations with Geminin 4 Hydrogen
+# Wa-Tor simulations with Gemini 4 Hydrogen
 Create a browser-based [Wa-Tor](https://en.wikipedia.org/wiki/Wa-Tor) simulation that emphasizes correct predator-prey cellular automaton behavior.
 
 This project used the model [Gemini 4 Hydrogen](https://artificialanalysis.ai/models/solar-mini4) at medium level.  I'm developing with the Visual Studio Code (1.147.0) [chat panel](https://code.visualstudio.com/docs/chat/chat-overview).
