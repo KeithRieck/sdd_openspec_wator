@@ -19,4 +19,4 @@ This project used the open weight model [Ergo](https://artificialanalysis.ai/mod
 
 4. Archive step:
     - `/openspec-archive-change`
-    - Total cost for this project:  $0.86
+    - Total cost for this project:  $0.97

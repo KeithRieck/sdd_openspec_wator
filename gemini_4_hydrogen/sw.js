@@ -7,7 +7,7 @@
  */
 
 const CACHE_NAME = 'wator-gemini_4_hydrogen';
-const APP_SHELL = [
+const ASSETS = [
     './',
     './index.html',
     './manifest.webmanifest',
@@ -32,7 +32,7 @@ const APP_SHELL = [
 
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL))
+        caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
     );
     self.skipWaiting();
 });
