@@ -6,7 +6,7 @@ import { SimulationScene } from './scenes/SimulationScene.js';
  * Application entry point creating the full-window Phaser 4 `Game` instance
  * using `Phaser.Scale.RESIZE` for responsive desktop and tablet viewports.
  *
- * Traces to: PUI-01, PUI-03, PWA-01
+ * Traces to: app-shell 2, world-rendering 1, simulation-controls 1
  */
 const gameConfig = {
     type: Phaser.AUTO,

@@ -2,7 +2,8 @@
  * Centralized programmer-editable configuration constants for the Wa-Tor simulation,
  * Phaser rendering palette, playback speeds, and responsive layout geometry.
  *
- * Traces to: PWA-02, WSE-01, PUI-02, PUI-03, PUI-05, PUI-06
+ * Traces to: app-shell 4, world-rendering 6-7, simulation-controls 2-3,
+ * simulation-engine 2, population-history 1
  */
 
 export const SIMULATION_CONFIG = Object.freeze({
