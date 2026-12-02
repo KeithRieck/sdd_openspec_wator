@@ -13,7 +13,7 @@ const CACHE_NAME = 'wator-simulation-v1';
  * List of app shell files to cache on install.
  * Uses relative paths for subpath deployment support.
  */
-const APP_SHELL = [
+const ASSETS = [
     './',
     './index.html',
     './manifest.webmanifest',
@@ -45,7 +45,7 @@ self.addEventListener('install', (event) => {
         caches.open(CACHE_NAME)
             .then((cache) => {
                 console.log('[ServiceWorker] Caching app shell');
-                return cache.addAll(APP_SHELL);
+                return cache.addAll(ASSETS);
             })
             .then(() => {
                 return self.skipWaiting();

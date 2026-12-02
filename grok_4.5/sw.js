@@ -4,7 +4,7 @@
  */
 
 const CACHE_NAME = 'wator-v1-grok';
-const APP_SHELL = [
+const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
@@ -27,7 +27,7 @@ const APP_SHELL = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())
   );
 });
 

@@ -7,7 +7,7 @@
  * on network availability (pwa R3).
  */
 
-const CACHE_NAME = 'wator-shell-v1';
+const CACHE_NAME = 'wator-awen-3.8';
 
 /** App shell and same-origin assets to precache (pwa R2). */
 const ASSETS = [

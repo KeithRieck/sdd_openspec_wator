@@ -6,7 +6,7 @@
  */
 
 const CACHE_NAME = 'wtor-v1-mimo';
-const APP_SHELL = [
+const ASSETS = [
   './',
   './index.html',
   './src/main.js',
@@ -26,7 +26,7 @@ const APP_SHELL = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
+      .then((cache) => cache.addAll(ASSETS))
       .then(() => self.skipWaiting())
   );
 });

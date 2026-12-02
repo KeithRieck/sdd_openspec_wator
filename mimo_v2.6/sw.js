@@ -12,7 +12,7 @@
 const CACHE_NAME = 'wator-app-v2';
 
 /** App shell and same-origin assets to cache on install (spec Req 31.1). */
-const APP_SHELL = [
+const ASSETS = [
     './',
     './index.html',
     './manifest.webmanifest',
@@ -35,7 +35,7 @@ const APP_SHELL = [
 self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE_NAME)
-            .then((cache) => cache.addAll(APP_SHELL))
+            .then((cache) => cache.addAll(ASSETS))
             .then(() => self.skipWaiting())
     );
 });

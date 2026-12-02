@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wator-shell-v1';
+const CACHE_NAME = 'wator-grok-4.6';
 const ASSETS = [
     './',
     './index.html',
