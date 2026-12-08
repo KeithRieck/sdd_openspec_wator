@@ -8,5 +8,8 @@ This project used the  model [Gemini 4 Neon](https://artificialanalysis.ai/model
 # Development:
 1. Plan step:
     - /plan I want to create a web app that runs the wa-tor simulation, using the requirements from  the prd-v001.md file.
+    - Antigraivity created a [implementation_plan.md](docs/plans/implementation_plan.md) file in the [docs/plans/](docs/plans/) directory.
+    - I approved the plan and hit the "Proceed" button.
 2. Proceed step:
-    - I hit the "Proceed" button.
+    - Code is generated.
+    

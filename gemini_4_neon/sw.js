@@ -7,9 +7,9 @@
  * yet cached.
  */
 
-const CACHE_NAME = 'wator-shell-v1';
+const CACHE_NAME = 'wator-gemini_4_neon';
 
-const APP_SHELL_ASSETS = [
+const ASSETS = [
     './',
     './index.html',
     './manifest.webmanifest',
@@ -30,7 +30,7 @@ const APP_SHELL_ASSETS = [
 
 self.addEventListener('install', (event) => {
     event.waitUntil(
-        caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL_ASSETS))
+        caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
     );
     self.skipWaiting();
 });
