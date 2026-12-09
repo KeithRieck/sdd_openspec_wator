@@ -3,7 +3,7 @@ Hosted at:  https://keithrieck.github.io/sdd_openspec_wator/gemini_4_neon/index.
 # Wa-Tor simulations with Gemini 4 Neon
 Create a browser-based [Wa-Tor](https://en.wikipedia.org/wiki/Wa-Tor) simulation that emphasizes correct predator-prey cellular automaton behavior.
 
-This project used the  model [Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon) at low level.  I'm developing with the Visual Studio Code (1.148.0) [chat panel](https://code.visualstudio.com/docs/chat/chat-overview).
+This project used the  model [Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon) at low level.  I'm developing with the [Antigravity](https://antigravity.google/) version 2.39.0.  This project did not use OpenSpec at all.
 
 # Development:
 1. Plan step:
@@ -12,4 +12,3 @@ This project used the  model [Gemini 4 Neon](https://artificialanalysis.ai/model
     - I approved the plan and hit the "Proceed" button.
 2. Proceed step:
     - Code is generated.
-    
