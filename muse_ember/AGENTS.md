@@ -15,7 +15,7 @@
 * When deleting a file in a directory managed by git, always use `git rm` for the deletion.
 * When moving or renaming a file (or directory) in a directory managed by git, always use `git mv` for the operation.
 
-# Documentation & Planning Rules
+# Antigravity Documentation & Planning Rules
 
 - Maintain all project implementation plans, architecture notes, and walkthroughs inside `docs/plans/` in the workspace root.
 - Whenever you generate or update an Implementation Plan, Task List, or Walkthrough artifact, save a matching Markdown copy in `docs/plans/` using the naming format `YYYY-MM-DD-<short-topic>.md`.
