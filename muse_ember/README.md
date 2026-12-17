@@ -14,8 +14,8 @@ This project used the open weight model [Muse Ember 1.1](https://artificialanaly
 
 2. Apply step:
     - `/openspec-apply-change`
-    - So far, the cost has been just over 2 cents.
+    - So far, the cost has been 2.41 cents.
 
 3. Archive step:
     - `/openspec-archive-change`
-    - Total cost for this project:  $0.97
+    - Total cost for this project:  3.23 cents.
