@@ -6,8 +6,8 @@
  * load; first-load offline behavior depends on network availability.
  */
 
-const CACHE_NAME = 'wator-v1';
-const APP_SHELL = [
+const CACHE_NAME = 'wator-vmuse-ember';
+const ASSETS = [
     './',
     './index.html',
     './manifest.webmanifest',
@@ -29,7 +29,7 @@ const APP_SHELL = [
 self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE_NAME)
-            .then((cache) => cache.addAll(APP_SHELL))
+            .then((cache) => cache.addAll(ASSETS))
             .then(() => self.skipWaiting())
     );
 });

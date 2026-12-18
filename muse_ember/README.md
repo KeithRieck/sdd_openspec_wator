@@ -3,7 +3,7 @@ Hosted at:  https://keithrieck.github.io/sdd_openspec_wator/muse_ember/index.htm
 # Wa-Tor simulations with Muse Ember
 Create a browser-based [Wa-Tor](https://en.wikipedia.org/wiki/Wa-Tor) simulation that emphasizes correct predator-prey cellular automaton behavior.
 
-This project used the open weight model [Muse Ember 1.1](https://artificialanalysis.ai/models/muse-ember-1-1) at medium level.  I'm developing with the Visual Studio Code (1.151.0) [chat panel](https://code.visualstudio.com/docs/chat/chat-overview).
+This project used the Meta model [Muse Ember 1.1](https://artificialanalysis.ai/models/muse-ember-1-1) at max level.  I'm developing with the Visual Studio Code (1.151.0) [chat panel](https://code.visualstudio.com/docs/chat/chat-overview).
 
 # Development:
 1. Exploration step:
